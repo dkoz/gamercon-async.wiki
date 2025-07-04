@@ -1,8 +1,9 @@
 This is all the available RCON commands as of patch `0.20.117`
-## Available RCON Commands
+## Execution
 * RCON_AUTH 0x01
 * RCON_EXECCOMMAND 0x02
 * RCON_RESPONSE_VALUE 0x03
+## RCON Commands
 * RCON_ANNOUNCE 0x10
 * RCON_DIRECTMESSAGE 0x11
 * RCON_SERVERDETAILS  0x12
