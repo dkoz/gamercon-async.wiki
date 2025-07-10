@@ -6,10 +6,14 @@ This is all the available RCON commands as of patch `0.20.117`
 ## RCON Commands
 * RCON_ANNOUNCE 0x10
 * RCON_DIRECTMESSAGE 0x11
+  * Format: `SteamID,Message`
 * RCON_SERVERDETAILS  0x12
 * RCON_UPDATEPLAYABLES 0x15
+  * Format: `Hypsilophodon,Pachycephalosaurus,Stegosaurus,Tenontosaurus,Carnotaurus,Ceratosaurus,Deinosuchus,Diabloceratops,Omniraptor,Pteranodon,Troodon,Beipiaosaurus,Gallimimus,Dilophosaurus,Herrerasaurus,Maiasaura,Triceratops`
 * RCON_BANPLAYER 0x20
+  * Format: `PlayerName,SteamID,BanReason,Time`
 * RCON_KICKPLAYER 0x30
+  * Format: `SteamID,Reason`
 * RCON_GETPLAYERLIST 0x40
 * RCON_SAVE 0x50
 * RCON_GETPLAYERDATA 0x77
